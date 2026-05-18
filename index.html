@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آلة حاسبة مع السجل</title>
+    <!-- ربط ملف الستايل الخارجي -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- حاوية الآلة الحاسبة -->
+    <div class="calculator">
+        <input type="text" id="screen" readonly>
+        <div class="buttons">
+            <button class="clear" onclick="clr()">C</button>
+            <button class="operator" onclick="add('/')">/</button>
+            <button class="operator" onclick="add('*')">*</button>
+
+            <button onclick="add('7')">7</button>
+            <button onclick="add('8')">8</button>
+            <button onclick="add('9')">9</button>
+            <button class="operator" onclick="add('-')">-</button>
+
+            <button onclick="add('4')">4</button>
+            <button onclick="add('5')">5</button>
+            <button onclick="add('6')">6</button>
+            <button class="operator" onclick="add('+')">+</button>
+
+            <button onclick="add('1')">1</button>
+            <button onclick="add('2')">2</button>
+            <button onclick="add('3')">3</button>
+            <button class="equal" onclick="equal()">=</button>
+
+            <button onclick="add('0')" style="grid-column: span 2;">0</button>
+            <button onclick="add('.')">.</button>
+        </div>
+    </div>
+
+    <!-- قسم السجل -->
+    <div class="history-container">
+        <h3>
+            <span>السجل (History)</span>
+            <button class="btn-clear-history" onclick="clearHistory()">مسح</button>
+        </h3>
+        <ul id="history-list">
+            <!-- العمليات تظهر هنا تلقائيًا -->
+        </ul>
+    </div>
+
+    <!-- ربط ملف الجافا سكريبت الخارجي -->
+    <script src="script.js"></script>
+</body>
+</html>
